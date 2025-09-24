@@ -1,0 +1,63 @@
+body {
+  background-color: #0f2a36;
+  font-family: Arial, sans-serif;
+}
+.container{
+  width: 60%;
+  margin: auto;
+}
+/* صندوق النموذج */
+.box {
+  /* background-color: #142d3c; */
+  border-radius: 10px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.4);
+}
+
+/* تنسيق الحقول */
+input.form-control {
+  background-color: transparent;
+  border: 1px solid #00bcd4;
+  color: #2f5a5a;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+/* Placeholder */
+input::placeholder {
+  color: #999;
+  opacity: 1;
+}
+
+/* زر التسجيل */
+button#signup {
+  background-color: transparent;
+  border: 2px solid #00bcd4;
+  color: #00bcd4;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+button#signup:hover {
+  background-color: #00bcd4;
+  color: #fff;
+}
+
+
+span.text-danger {
+  font-size: 14px;
+  display: block;
+  margin-top: 2px;
+}
+h1{
+  padding-bottom: 15px;
+}
+
+.any {
+  box-shadow: 0 0 20px 20px rgba(14, 15, 15, 0.5);
+}
+
+#username {
+  
+  color: #00d1d1;
+}
